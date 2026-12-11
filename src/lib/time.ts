@@ -50,3 +50,9 @@ export function ageText(iso: string, now: Date): string {
   const days = Math.floor(hours / 24);
   return `${days} days ago`;
 }
+
+/** Short label such as "10 Dec 13:15" for chart axes, in UK time. */
+export function formatUkDayTime(iso: string): string {
+  const full = formatUkDateTime(iso);
+  return full.replace(/ \d{4},/, "");
+}

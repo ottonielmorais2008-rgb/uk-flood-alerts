@@ -5,7 +5,7 @@ export interface RequestOptions {
   timeoutMs?: number;
 }
 
-export const DEFAULT_TIMEOUT_MS = 10_000;
+export const DEFAULT_TIMEOUT_MS = 15_000;
 
 /**
  * GET a JSON document. Every failure becomes an ApiError with a kind the UI can describe:

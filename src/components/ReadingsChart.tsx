@@ -1,5 +1,5 @@
 import { formatValue } from "../lib/readings";
-import { formatUkShortTime } from "../lib/time";
+import { formatUkDayTime } from "../lib/time";
 import type { Reading, TypicalRange } from "../lib/types";
 
 const W = 640;
@@ -33,7 +33,7 @@ export function ReadingsChart({ readings, range, unit }: Props) {
   const points = readings.map((r) => `${x(r.time).toFixed(1)},${y(r.value).toFixed(1)}`).join(" ");
   const last = readings[readings.length - 1];
   const description =
-    `Line chart of ${readings.length} readings from ${formatUkShortTime(readings[0].time)} to ${formatUkShortTime(last.time)} UK time. ` +
+    `Line chart of ${readings.length} readings from ${formatUkDayTime(readings[0].time)} to ${formatUkDayTime(last.time)} UK time. ` +
     `Lowest ${formatValue(Math.min(...values))} ${unit}, highest ${formatValue(Math.max(...values))} ${unit}, latest ${formatValue(last.value)} ${unit}.` +
     (range ? ` Typical range ${formatValue(range.low)} to ${formatValue(range.high)} ${unit}.` : "");
 
@@ -65,10 +65,10 @@ export function ReadingsChart({ readings, range, unit }: Props) {
         {unit}
       </text>
       <text x={PAD.left} y={H - 10} textAnchor="start" className="chart-label">
-        {formatUkShortTime(readings[0].time)}
+        {formatUkDayTime(readings[0].time)}
       </text>
       <text x={W - PAD.right} y={H - 10} textAnchor="end" className="chart-label">
-        {formatUkShortTime(last.time)}
+        {formatUkDayTime(last.time)}
       </text>
       <polyline points={points} fill="none" stroke="var(--line)" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round" />
       <circle cx={x(last.time)} cy={y(last.value)} r="4.5" fill="var(--line)" stroke="#fff" strokeWidth="1.5" />

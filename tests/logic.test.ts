@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { compareToRange, formatValue, isStale, latestReading } from "../src/lib/readings";
 import { countBySeverity, filterWarnings, latestChange, severityInfo } from "../src/lib/severity";
-import { ageText, formatUkDateTime } from "../src/lib/time";
+import { ageText, formatUkDateTime, formatUkDayTime, formatUkShortTime } from "../src/lib/time";
 import type { FloodWarning, SeverityLevel } from "../src/lib/types";
 
 function warning(overrides: Partial<FloodWarning>): FloodWarning {
@@ -111,6 +111,11 @@ describe("time", () => {
   it("converts UTC reading times to UK time, winter and summer", () => {
     expect(formatUkDateTime("2026-12-11T12:45:00Z")).toBe("11 Dec 2026, 12:45");
     expect(formatUkDateTime("2026-07-01T12:45:00Z")).toBe("1 Jul 2026, 13:45");
+  });
+
+  it("makes short axis labels", () => {
+    expect(formatUkDayTime("2026-12-10T13:15:00Z")).toBe("10 Dec 13:15");
+    expect(formatUkShortTime("2026-07-01T12:05:00Z")).toBe("13:05");
   });
 
   it("returns unreadable input unchanged", () => {
