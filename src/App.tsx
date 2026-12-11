@@ -1,10 +1,13 @@
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import { createFloodApi, type FloodApi } from "./lib/api";
+import type { FloodWarning } from "./lib/types";
+import { StationsPanel, type NearRequest } from "./components/StationsPanel";
 import { WarningsPanel } from "./components/WarningsPanel";
 
 export function App({ api }: { api?: FloodApi }) {
   const defaultApi = useMemo(() => createFloodApi(), []);
   const client = api ?? defaultApi;
+  const [near, setNear] = useState<NearRequest | null>(null);
 
   return (
     <>
@@ -21,7 +24,11 @@ export function App({ api }: { api?: FloodApi }) {
           <a href="https://check-for-flooding.service.gov.uk/">GOV.UK check for flooding</a>. In an emergency, call 999.
         </div>
         <div className="grid">
-          <WarningsPanel api={client} onFindStations={() => undefined} />
+          <WarningsPanel
+            api={client}
+            onFindStations={(w: FloodWarning) => setNear((prev) => ({ areaId: w.floodAreaId, areaName: w.area, nonce: (prev?.nonce ?? 0) + 1 }))}
+          />
+          <StationsPanel api={client} nearRequest={near} />
         </div>
       </main>
       <footer className="site-footer">
