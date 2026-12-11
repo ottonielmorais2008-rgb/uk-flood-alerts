@@ -1,0 +1,71 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/0009.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/0009.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/0009.html" ]
+  }
+   ,
+  "items" : { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/0009" ,
+    "RLOIid" : "7393" ,
+    "catchmentName" : "London" ,
+    "dateOpened" : "1989-01-01" ,
+    "eaAreaName" : "Thames - Kent and South London" ,
+    "eaRegionName" : "Thames" ,
+    "easting" : 517070 ,
+    "label" : "Richmond" ,
+    "lat" : 51.462258 ,
+    "long" : -0.316193 ,
+    "measures" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/0009-level-tidal_level-i-15_min-mAOD" ,
+      "datumType" : "http://environment.data.gov.uk/flood-monitoring/def/core/datumAOD" ,
+      "label" : "Richmond - level-tidal_level-i-15_min-mAOD" ,
+      "latestReading" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/data/readings/0009-level-tidal_level-i-15_min-mAOD/2026-12-11T13-00-00Z" ,
+        "date" : "2026-12-11" ,
+        "dateTime" : "2026-12-11T13:00:00Z" ,
+        "measure" : "http://environment.data.gov.uk/flood-monitoring/id/measures/0009-level-tidal_level-i-15_min-mAOD" ,
+        "value" : 0.494
+      }
+       ,
+      "notation" : "0009-level-tidal_level-i-15_min-mAOD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Tidal Level" ,
+      "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/0009" ,
+      "stationReference" : "0009" ,
+      "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Measure", "http://environment.data.gov.uk/flood-monitoring/def/core/WaterLevel" ] ,
+      "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+      "unitName" : "mAOD" ,
+      "valueType" : "instantaneous"
+    }
+     ,
+    "northing" : 175043 ,
+    "notation" : "0009" ,
+    "riverName" : "Thames Tideway" ,
+    "stageScale" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/0009/stageScale" ,
+      "datum" : 0 ,
+      "maxOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/0009/stageScale/maxOnRecord" ,
+        "dateTime" : "2018-12-11T14:00:00" ,
+        "value" : 5.3
+      }
+       ,
+      "scaleMax" : 6
+    }
+     ,
+    "stationReference" : "0009" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "statusDate" : "2017-08-14T08:59:00" ,
+    "town" : "Richmond" ,
+    "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Coastal", "http://environment.data.gov.uk/flood-monitoring/def/core/Station" ] ,
+    "wiskiID" : "3550TH"
+  }
+}
+

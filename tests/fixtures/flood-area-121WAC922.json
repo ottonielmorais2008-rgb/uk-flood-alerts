@@ -1,0 +1,57 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922.rdf", "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922.ttl", "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922.html" ]
+  }
+   ,
+  "items" : { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922" ,
+    "county" : "County Durham, Hartlepool, North Tyneside, South Tyneside, Sunderland" ,
+    "currentWarning" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/floods/121WAC922" ,
+      "description" : "Tyne and Wear coast" ,
+      "eaAreaName" : "North East" ,
+      "eaRegionName" : "No longer used" ,
+      "floodArea" : "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922" ,
+      "floodAreaID" : "121WAC922" ,
+      "isTidal" : true ,
+      "message" : "High tides today may lead to flooding. \nFlooding is possible from 04:15PM to 07:00PM on 11/12/2026. \nLocations most affected will be coastal roads and footpaths. Areas of concern being Seaham Harbour and Docks, as well as Seaburn Lower Promenade. \nWe are closely monitoring the situation . \nTake care and avoid walking, cycling or driving through flood water.   \nThis message will be updated by 10:00AM on Saturday 12 December or as the situation changes.\n" ,
+      "severity" : "Flood alert" ,
+      "severityLevel" : 3 ,
+      "timeMessageChanged" : "2026-12-11T11:57:00" ,
+      "timeRaised" : "2026-12-11T11:57:57" ,
+      "timeSeverityChanged" : "2026-12-11T11:57:00" ,
+      "type" : "http://environment.data.gov.uk/flood-monitoring/def/core/FloodAlertOrWarning"
+    }
+     ,
+    "description" : "North Sea from St Mary's Lighthouse to Crimdon Park, North Hartlepool" ,
+    "eaAreaName" : "North East" ,
+    "envelope" : { 
+      "lowerCorner" : { 
+        "x" : 434465 ,
+        "y" : 536210
+      }
+       ,
+      "upperCorner" : { 
+        "x" : 449517 ,
+        "y" : 575943
+      }
+    }
+     ,
+    "fwdCode" : "121WAC922" ,
+    "label" : "Tyne and Wear coast" ,
+    "lat" : 54.87693 ,
+    "long" : -1.34014 ,
+    "notation" : "121WAC922" ,
+    "polygon" : "http://environment.data.gov.uk/flood-monitoring/id/floodAreas/121WAC922/polygon" ,
+    "quickDialNumber" : "130104" ,
+    "riverOrSea" : "North Sea" ,
+    "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/FloodAlertArea", "http://environment.data.gov.uk/flood-monitoring/def/core/FloodArea" ]
+  }
+}
+

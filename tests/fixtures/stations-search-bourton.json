@@ -1,0 +1,114 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations.csv?parameter=level&search=Bourton&_limit=10", "http://environment.data.gov.uk/flood-monitoring/id/stations.rdf?parameter=level&search=Bourton&_limit=10", "http://environment.data.gov.uk/flood-monitoring/id/stations.ttl?parameter=level&search=Bourton&_limit=10", "http://environment.data.gov.uk/flood-monitoring/id/stations.html?parameter=level&search=Bourton&_limit=10" ] ,
+    "limit" : 10
+  }
+   ,
+  "items" : [ { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1029TH" ,
+    "RLOIid" : "7041" ,
+    "catchmentName" : "Cotswolds" ,
+    "dateOpened" : "1994-01-01" ,
+    "easting" : 417990 ,
+    "label" : "Bourton Dickler" ,
+    "lat" : 51.874767 ,
+    "long" : -1.740083 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1029TH-level-downstage-i-15_min-mASD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Downstream Stage" ,
+      "unitName" : "mASD"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1029TH-level-stage-i-15_min-mASD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "mASD"
+    }
+     ] ,
+    "northing" : 219610 ,
+    "notation" : "1029TH" ,
+    "riverName" : "River Dikler" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1029TH/stageScale" ,
+    "stationReference" : "1029TH" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Little Rissington" ,
+    "wiskiID" : "1029TH"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E24806" ,
+    "RLOIid" : "6263" ,
+    "catchmentName" : "Upper and Bedford Ouse" ,
+    "dateOpened" : "1999-06-29" ,
+    "datumOffset" : 71.4 ,
+    "easting" : 472900 ,
+    "gridReference" : "SP 72900 33100" ,
+    "label" : "Bourton Grounds" ,
+    "lat" : 51.991569 ,
+    "long" : -0.939719 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/E24806-level-stage-i-15_min-mASD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "mASD"
+    }
+     ] ,
+    "northing" : 233100 ,
+    "notation" : "E24806" ,
+    "riverName" : "Twin" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/E24806/stageScale" ,
+    "stationReference" : "E24806" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusSuspended" ,
+    "town" : "Bourton Grounds" ,
+    "wiskiID" : "L33885"
+  }
+  , { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1020TH" ,
+    "RLOIid" : "7040" ,
+    "catchmentName" : "Cotswolds" ,
+    "dateOpened" : "1994-01-01" ,
+    "easting" : 416070 ,
+    "label" : "Bourton Windrush" ,
+    "lat" : 51.886693 ,
+    "long" : -1.767911 ,
+    "measures" : [ { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1020TH-level-downstage-i-15_min-mASD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Downstream Stage" ,
+      "unitName" : "mASD"
+    }
+    , { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/1020TH-level-stage-i-15_min-mASD" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "unitName" : "mASD"
+    }
+     ] ,
+    "northing" : 220930 ,
+    "notation" : "1020TH" ,
+    "riverName" : "River Windrush" ,
+    "stageScale" : "http://environment.data.gov.uk/flood-monitoring/id/stations/1020TH/stageScale" ,
+    "stationReference" : "1020TH" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusActive" ,
+    "town" : "Bourton-On-The-Water" ,
+    "wiskiID" : "1020TH"
+  }
+   ]
+}
+
