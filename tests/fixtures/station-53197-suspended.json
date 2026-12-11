@@ -1,0 +1,78 @@
+{ 
+  "@context" : "http://environment.data.gov.uk/flood-monitoring/meta/context.jsonld" ,
+  "meta" : { 
+    "publisher" : "Environment Agency" ,
+    "licence" : "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/" ,
+    "documentation" : "http://environment.data.gov.uk/flood-monitoring/doc/reference" ,
+    "version" : "0.9" ,
+    "comment" : "Status: Beta service" ,
+    "hasFormat" : [ "http://environment.data.gov.uk/flood-monitoring/id/stations/53197.rdf", "http://environment.data.gov.uk/flood-monitoring/id/stations/53197.ttl", "http://environment.data.gov.uk/flood-monitoring/id/stations/53197.html" ]
+  }
+   ,
+  "items" : { 
+    "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197" ,
+    "RLOIid" : "3004" ,
+    "catchmentName" : "Bristol Avon Little Avon Axe and North Somerset St" ,
+    "dateOpened" : "2005-01-01" ,
+    "eaAreaName" : "South West - Wessex" ,
+    "eaRegionName" : "South West" ,
+    "easting" : 374636 ,
+    "label" : "Witham Friary" ,
+    "lat" : 51.169425 ,
+    "long" : -2.364153 ,
+    "measures" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/measures/53197-level-stage-i-15_min-m" ,
+      "label" : "WITHAM FRIARY - level-stage-i-15_min-m" ,
+      "latestReading" : "http://environment.data.gov.uk/flood-monitoring/data/readings/53197-level-stage-i-15_min-m/2026-01-06T17-15-00Z" ,
+      "notation" : "53197-level-stage-i-15_min-m" ,
+      "parameter" : "level" ,
+      "parameterName" : "Water Level" ,
+      "period" : 900 ,
+      "qualifier" : "Stage" ,
+      "station" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197" ,
+      "stationReference" : "53197" ,
+      "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/Measure", "http://environment.data.gov.uk/flood-monitoring/def/core/WaterLevel" ] ,
+      "unit" : "http://qudt.org/1.1/vocab/unit#Meter" ,
+      "unitName" : "m" ,
+      "valueType" : "instantaneous"
+    }
+     ,
+    "northing" : 141195 ,
+    "notation" : "53197" ,
+    "riverName" : "Somerset Frome" ,
+    "stageScale" : { 
+      "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197/stageScale" ,
+      "datum" : 0 ,
+      "highestRecent" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197/stageScale/highestRecent" ,
+        "dateTime" : "2013-12-18T22:15:00" ,
+        "value" : 1.827
+      }
+       ,
+      "maxOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197/stageScale/maxOnRecord" ,
+        "dateTime" : "2008-12-13T08:15:00" ,
+        "value" : 2.782
+      }
+       ,
+      "minOnRecord" : { 
+        "@id" : "http://environment.data.gov.uk/flood-monitoring/id/stations/53197/stageScale/minOnRecord" ,
+        "dateTime" : "2009-07-02T07:45:00" ,
+        "value" : 0.06
+      }
+       ,
+      "scaleMax" : 3 ,
+      "typicalRangeHigh" : 0.689 ,
+      "typicalRangeLow" : 0
+    }
+     ,
+    "stationReference" : "53197" ,
+    "status" : "http://environment.data.gov.uk/flood-monitoring/def/core/statusSuspended" ,
+    "statusDate" : "2026-01-19T00:00:00" ,
+    "statusReason" : "This station is temporarily unavailable due to an equipment fault. We are working to get the station back online." ,
+    "town" : "Witham Friary" ,
+    "type" : [ "http://environment.data.gov.uk/flood-monitoring/def/core/SingleLevel", "http://environment.data.gov.uk/flood-monitoring/def/core/Station" ] ,
+    "wiskiID" : "531110_FW"
+  }
+}
+
