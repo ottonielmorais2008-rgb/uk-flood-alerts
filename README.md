@@ -91,10 +91,12 @@ npm run dev        # http://localhost:5173
 - **UI** (Testing Library): loading, empty, error and retry, network and timeout states, cancelling on unmount, keeping old data when a refresh fails, refresh, severity filter and search with count announcements, station search and selection, above, within and below the typical range, no typical range, suspended station, stale reading, failed readings, no search results and nearby stations.
 - **Accessibility**: axe-core (WCAG 2.0 and 2.1 A and AA rules plus best practices) runs in 13 states of the app, with no violations.
 
+- **Live check**: axe-core (same rule set, including colour contrast) was also run in headless Chrome against the deployed site, in 11 states: warnings loaded, a message open, a filter with no match, station results, a station with its chart, the same with the readings table open, stations near a warning area, a simulated API error (503), a simulated timeout, a simulated empty list, and a 375 px mobile width. Result: **0 violations in all 11 states**, and no horizontal scrolling at 375 px. In the two chart states axe could not decide colour contrast automatically for the chart text and the scrolling table (reported as "needs review", not as a failure); the colours used there, #374151 on #cfe8d6 and on white, and #1b1b1b on #eef2f6 and white, measure 7.9:1 or better, but that was a calculation, not a screen-reader or human check.
+
 **Not yet tested:**
 
 - A manual screen-reader pass (for example NVDA or VoiceOver) and a manual keyboard-only walkthrough.
-- Colour contrast inside the unit tests: jsdom has no layout or stylesheet, so contrast needs a real browser.
+- Colour contrast inside the unit tests: jsdom has no layout or stylesheet, so contrast is only covered by the live check above.
 - Real-device, Safari and Firefox testing.
 - Behaviour during a major flood event: when the live API was checked there were only Flood Alerts, so Severe Flood Warning and Flood Warning appear in the tests with real records whose severity was edited, not with live ones.
 
