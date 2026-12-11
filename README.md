@@ -51,7 +51,7 @@ Built to WCAG 2.1 AA:
 - Reading comparisons also use text and an icon ("Within the typical range").
 - `aria-live` regions announce result counts ("Showing 3 of 9 warnings and alerts."), loading and errors. Errors use `role="alert"`.
 - Every input has a visible `<label>`; the filter and search forms are `search` landmarks; a skip link jumps to the content.
-- Everything works with the keyboard, with a strong visible focus ring. Controls are at least 44 px tall.
+- Built from native controls (buttons, inputs, checkboxes, disclosure widgets), with a strong visible focus ring and controls at least 44 px tall. A manual keyboard-only pass is listed under "Not yet tested".
 - The chart has a text description, and the same data is available as a table.
 - Times use `<time>`; decorative icons are hidden from screen readers; the spinner stops with `prefers-reduced-motion`.
 
@@ -89,11 +89,11 @@ npm run dev        # http://localhost:5173
 - **API layer** (mocked `fetch`, with real API responses saved as fixtures): URLs and query strings, parsing of warnings, stations, readings and typical ranges, an empty list, malformed items, a missing `items` field, unreadable JSON, HTTP 404, 429, 500 and 503, a network failure, **timeout**, caller abort, an already-aborted signal, a single measure given as an object, a suspended station with a URL as its latest reading, a station with no measures, a failing readings request, bad readings, and a missing flood-area location.
 - **Logic**: severity filtering, sorting and searching, comparison with the typical range (including the boundaries), stale readings, UK time conversion across winter and summer, and age text.
 - **UI** (Testing Library): loading, empty, error and retry, network and timeout states, cancelling on unmount, keeping old data when a refresh fails, refresh, severity filter and search with count announcements, station search and selection, above, within and below the typical range, no typical range, suspended station, stale reading, failed readings, no search results and nearby stations.
-- **Accessibility**: axe-core (WCAG 2.0 and 2.1 A and AA rules plus best practices) runs in 12 states of the app, with no violations.
+- **Accessibility**: axe-core (WCAG 2.0 and 2.1 A and AA rules plus best practices) runs in 13 states of the app, with no violations.
 
 **Not yet tested:**
 
-- A manual screen-reader pass (for example NVDA or VoiceOver).
+- A manual screen-reader pass (for example NVDA or VoiceOver) and a manual keyboard-only walkthrough.
 - Colour contrast inside the unit tests: jsdom has no layout or stylesheet, so contrast needs a real browser.
 - Real-device, Safari and Firefox testing.
 - Behaviour during a major flood event: when the live API was checked there were only Flood Alerts, so Severe Flood Warning and Flood Warning appear in the tests with real records whose severity was edited, not with live ones.
