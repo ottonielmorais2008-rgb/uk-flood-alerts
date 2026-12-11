@@ -174,8 +174,8 @@ export function StationDetailView({ api, stationId }: { api: FloodApi; stationId
             "Not updated yet"
           )}
         </span>
-        <button type="button" className="button button-secondary" onClick={reload} disabled={busy}>
-          Refresh<span className="sr-only"> station reading</span>
+        <button type="button" className="button button-secondary" aria-label="Refresh station reading" onClick={reload} disabled={busy}>
+          Refresh
         </button>
       </div>
       {status === "loading" && (

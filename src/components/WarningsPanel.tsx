@@ -55,8 +55,13 @@ function WarningCard({ warning, onFindStations }: { warning: FloodWarning; onFin
         ) : (
           <p className="meta">No message text was published for this area.</p>
         )}
-        <button type="button" className="button button-secondary" onClick={() => onFindStations(warning)}>
-          Find river stations near this area<span className="sr-only">: {warning.area}</span>
+        <button
+          type="button"
+          className="button button-secondary"
+          aria-label={`Find river stations near this area: ${warning.area}`}
+          onClick={() => onFindStations(warning)}
+        >
+          Find river stations near this area
         </button>
       </article>
     </li>
@@ -109,8 +114,14 @@ export function WarningsPanel({ api, onFindStations }: Props) {
               "Not updated yet"
             )}
           </span>
-          <button type="button" className="button button-secondary" onClick={reload} disabled={status === "loading" || status === "refreshing"}>
-            Refresh<span className="sr-only"> flood warnings</span>
+          <button
+            type="button"
+            className="button button-secondary"
+            aria-label="Refresh flood warnings"
+            onClick={reload}
+            disabled={status === "loading" || status === "refreshing"}
+          >
+            Refresh
           </button>
         </div>
       </div>
